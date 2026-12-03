@@ -2,8 +2,6 @@
 -- Public users can submit booking requests through a restricted RPC only.
 -- Only explicitly authorized admins can read/update bookings.
 
-create extension if not exists pgcrypto;
-
 create table if not exists public.admin_users (
   user_id uuid primary key references auth.users(id) on delete cascade,
   created_at timestamptz not null default now()
@@ -11,7 +9,7 @@ create table if not exists public.admin_users (
 
 create table if not exists public.bookings (
   id uuid primary key default gen_random_uuid(),
-  reference text unique not null default ('PG-' || upper(substr(encode(gen_random_bytes(7),'hex'),1,10))),
+  reference text unique not null default ('PG-' || upper(substr(replace(gen_random_uuid()::text,'-',''),1,10))),
   customer_name text not null check (char_length(customer_name) between 2 and 120),
   email text not null check (char_length(email) between 5 and 180),
   phone text not null check (char_length(phone) between 7 and 30),

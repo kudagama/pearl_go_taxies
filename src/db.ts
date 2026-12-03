@@ -1,5 +1,4 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { vehicles } from './data';
 const url=import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const key=import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 export const db: SupabaseClient | null = url && key ? createClient(url,key) : null;
@@ -8,10 +7,6 @@ export type BookingInput = {
  pickup_date:string; pickup_time:string; passengers:number; bags:number;
  service:string; vehicle_id:string; flight_number:string | null; notes:string | null;
 };
-export function estimateFare(vehicleId:string, km:number|null):number|null {
- const vehicle=vehicles.find(v=>v.id===vehicleId);
- return vehicle && km!==null && Number.isFinite(km) && km>0 ? Math.max(vehicle.minimumFare, Math.round(vehicle.perKm*km/100)*100):null;
-}
 export async function submitBooking(data:BookingInput):Promise<{reference:string}> {
  if (!db) throw new Error('Online bookings are not yet enabled. Please contact PearlGo to arrange your ride.');
  const {data:booking,error}=await db.rpc('create_booking_public',{payload:data});
