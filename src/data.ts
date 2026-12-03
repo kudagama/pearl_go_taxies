@@ -11,7 +11,7 @@ export const services = [
  {title:'Custom Journeys',text:'Your itinerary, your pace. We’ll help plan the right ride.',icon:'route'}
 ] as const;
 export const destinations = [
- {name:'Galle Fort',area:'Southern Coast',image:'https://images.unsplash.com/photo-1586613835341-99ce6ab8d7c0?auto=format&fit=crop&w=1000&q=85'},
- {name:'Ella',area:'Hill Country',image:'https://images.unsplash.com/photo-1578005342416-9a89a982ac71?auto=format&fit=crop&w=1000&q=85'},
- {name:'Sigiriya',area:'Cultural Triangle',image:'https://images.unsplash.com/photo-1588416936097-41850ab3d86d?auto=format&fit=crop&w=1000&q=85'}
+ {name:'Galle Fort',area:'Southern Coast',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Galle_Fort_Lighthouse.jpg?width=1280',credit:'Rovin Shanila',source:'https://commons.wikimedia.org/wiki/File:Galle_Fort_Lighthouse.jpg'},
+ {name:'Ella',area:'Hill Country',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Nine_Arch_Bridge_Ella.jpg?width=1280',credit:'Esh7788',source:'https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge_Ella.jpg'},
+ {name:'Sigiriya',area:'Cultural Triangle',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_Fortress.jpg?width=1280',credit:'LahiruJayathilake',source:'https://commons.wikimedia.org/wiki/File:Sigiriya_Fortress.jpg'}
 ];
