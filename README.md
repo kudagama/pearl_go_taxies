@@ -13,7 +13,7 @@ A responsive Sri Lanka taxi and private-tour request platform, built with **Reac
 - Secure staff sign-in at `/admin`, booking list, search, filters and status updates
 - No fabricated automatic quotes, inventory, driver assignments, payments or immediate confirmations
 
-**Important:** The advertised sample cars and travel photography are **illustrative only**. Replace with licensed/owned fleet photos, real vehicles, business contact information and approved prices before launch. The supplied brand artwork has been stored in `public/pearlgo-brand-reference.jpeg` for design reference. The website wordmark is rendered with typography until a standalone transparent logo is supplied.
+**Important:** The advertised sample cars and travel photography are **illustrative only**. Replace with licensed/owned fleet photos, real vehicles, business contact information and approved prices before launch. The supplied brand artwork has been stored in `public/pearlgo-brand-reference.jpeg` for design reference. A transparent PearlGo wordmark has been extracted from the provided brand artwork for use in the website header and footer.
 
 ## Run locally
 
